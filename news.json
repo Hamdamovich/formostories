@@ -1,5 +1,18 @@
 [
     {
+        "id": "n20261225130119",
+        "title": "🎄 YANGI YILINGIZ MUBORAK BO‘LSIN! 🌟",
+        "subtitle": "Aziz mijozlarimiz, qadrli hamkorlar va yurtdoshlar!\r\n«HAMDAM BINOKOR» qurilish kompaniyasi barchangizni kirib kelayotgan Yangi — 2027-yil bilan chin qalbdan samimiy muborakbod etadi! ✨\r\nOrtda qolayotgan yilda bizga bildirilgan ishonchingiz, hamkorligingiz va birgalikda erishgan yutuqlarimiz uchun har biringizga cheksiz minnatdorchilik bildiramiz. Sizning ishonchingiz biz uchun eng yuksak qadriyatdir! 🤝🏙\r\n💫 Yangi yilda sizga va oilangizga: • Mustahkam sog‘lik, tinchlik va xotirjamlik; • Xonadoningizga fayz, baraka va quvonch; • Ishlaringizda yangi zafarlar, omad va ulkan muvaffaqiyatlar; • Har bir boshlagan ezgu niyatingiz ro‘yobini tilaymiz!",
+        "type": "image",
+        "author": "Hamdam Binokor",
+        "date": "25.12.2026",
+        "icon": "INFO_ROUNDED",
+        "icon_color": "blue",
+        "icon_bg": "blue_50",
+        "pinned": true,
+        "image_url": "https://hamdamovich.github.io/formostories/media/yangi-yilingiz-muborak-bolsin-2026-12-25-130112.jpg"
+    },
+    {
         "id": "n20260817-1",
         "title": "Formo ilovasi yangilandi.",
         "subtitle": "Mijozlar foydalanishi uchun yaratilgan Formo Mobile ilovasini 1.2.0 versiyasi chiqdi yangilanishni Telegram kanalimizdan ko'chirib olishingiz mumkin.",
