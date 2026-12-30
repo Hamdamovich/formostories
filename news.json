@@ -11,17 +11,5 @@
         "icon_bg": "blue_50",
         "pinned": true,
         "image_url": "https://hamdamovich.github.io/formostories/media/yangi-yilingiz-muborak-bolsin-2026-12-25-130401.jpg"
-    },
-    {
-        "id": "n20260512-2",
-        "text": "text",
-        "title": "Yangi shartnomalarda Muddatli to'lov to'xtatildi",
-        "subtitle": "Yangi shartnomalar qilishda muddatli to'lovlar to'xtatilganini ma'lum qilamiz.",
-        "author": "Hamdam Binokor",
-        "date": "12.05.2026",
-        "icon": "LOCAL_OFFER_ROUNDED",
-        "icon_color": "orange",
-        "icon_bg": "orange_50",
-        "pinned": false
     }
 ]
