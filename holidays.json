@@ -1,8 +1,8 @@
 {
-    "updated": "30.12.2026 14:28",
+    "updated": "30.12.2026 14:33",
     "items": {
         "newyear": {
-            "mode": "off",
+            "mode": "auto",
             "start": "12-10",
             "end": "01-13",
             "uz": "Yangi yilingiz muborak bo'lsin!",
@@ -14,7 +14,7 @@
         },
         "vatan": {
             "mode": "auto",
-            "start": "12-29",
+            "start": "01-14",
             "end": "01-23",
             "uz": "Vatan himoyachilari kuni muborak!",
             "ru": "С Днём защитников Родины!",
