@@ -1,0 +1,137 @@
+{
+    "updated": "30.12.2026 14:27",
+    "items": {
+        "newyear": {
+            "mode": "auto",
+            "start": "12-10",
+            "end": "01-13",
+            "uz": "Yangi yilingiz muborak bo'lsin!",
+            "ru": "С Новым годом!",
+            "colors": [
+                "#B71C1C",
+                "#E53935"
+            ]
+        },
+        "vatan": {
+            "mode": "auto",
+            "start": "01-14",
+            "end": "01-23",
+            "uz": "Vatan himoyachilari kuni muborak!",
+            "ru": "С Днём защитников Родины!",
+            "colors": [
+                "#1B5E20",
+                "#558B2F"
+            ]
+        },
+        "mart8": {
+            "mode": "auto",
+            "start": "03-01",
+            "end": "03-10",
+            "uz": "8-mart — Xalqaro xotin-qizlar bayrami muborak!",
+            "ru": "С Международным женским днём 8 Марта!",
+            "colors": [
+                "#D81B60",
+                "#F06292"
+            ]
+        },
+        "navroz": {
+            "mode": "auto",
+            "start": "03-14",
+            "end": "03-23",
+            "uz": "Navro'z ayyomi muborak!",
+            "ru": "С праздником Навруз!",
+            "colors": [
+                "#2E7D32",
+                "#7CB342"
+            ]
+        },
+        "xotira": {
+            "mode": "auto",
+            "start": "05-02",
+            "end": "05-11",
+            "uz": "9-may — Xotira va qadrlash kuni",
+            "ru": "9 мая — День памяти и почестей",
+            "colors": [
+                "#4E342E",
+                "#8D3B32"
+            ]
+        },
+        "qongiroq": {
+            "mode": "auto",
+            "start": "05-18",
+            "end": "05-27",
+            "uz": "So'nggi qo'ng'iroq! Bitiruvchilarga oq yo'l!",
+            "ru": "Последний звонок! В добрый путь, выпускники!",
+            "colors": [
+                "#1565C0",
+                "#42A5F5"
+            ]
+        },
+        "bolalar": {
+            "mode": "auto",
+            "start": "05-28",
+            "end": "06-06",
+            "uz": "1-iyun — Bolalar kuni muborak!",
+            "ru": "С Днём защиты детей!",
+            "colors": [
+                "#FB8C00",
+                "#EC407A"
+            ]
+        },
+        "mustaqillik": {
+            "mode": "auto",
+            "start": "08-25",
+            "end": "09-03",
+            "uz": "Mustaqillik bayrami muborak!",
+            "ru": "С Днём независимости!",
+            "colors": [
+                "#0099B5",
+                "#1EB53A"
+            ]
+        },
+        "ustozlar": {
+            "mode": "auto",
+            "start": "09-24",
+            "end": "10-03",
+            "uz": "O'qituvchi va murabbiylar kuni muborak!",
+            "ru": "С Днём учителя и наставника!",
+            "colors": [
+                "#BF360C",
+                "#FB8C00"
+            ]
+        },
+        "til": {
+            "mode": "auto",
+            "start": "10-14",
+            "end": "10-23",
+            "uz": "O'zbek tili bayrami muborak!",
+            "ru": "С Днём узбекского языка!",
+            "colors": [
+                "#00695C",
+                "#26A69A"
+            ]
+        },
+        "bayroq": {
+            "mode": "auto",
+            "start": "11-11",
+            "end": "11-20",
+            "uz": "Davlat bayrog'i kuni muborak!",
+            "ru": "С Днём Государственного флага!",
+            "colors": [
+                "#0099B5",
+                "#1EB53A"
+            ]
+        },
+        "konstitutsiya": {
+            "mode": "auto",
+            "start": "11-30",
+            "end": "12-09",
+            "uz": "Konstitutsiya kuni muborak!",
+            "ru": "С Днём Конституции!",
+            "colors": [
+                "#1A237E",
+                "#3F6FB5"
+            ]
+        }
+    }
+}
